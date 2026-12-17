@@ -18,4 +18,5 @@ Simple clipper VST made on JUCE.
 
 ---
 **Version 1.0**
+
 ---
