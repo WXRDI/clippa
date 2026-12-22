@@ -27,7 +27,7 @@ PluginEditor::PluginEditor (PluginProcessor& p)
     addAndMakeVisible (processorRef.monitor);
     processorRef.monitor.setBounds (70, 40, 400, 150);
     addAndMakeVisible (outGainKnob);
-    outGainKnob.setBounds (70, processorRef.monitor.getBottom() + 10, 100, 100);
+    outGainKnob.setBounds (70, processorRef.monitor.getBottom() + 5, 100, 100);
 }
 
 PluginEditor::~PluginEditor()
